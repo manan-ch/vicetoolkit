@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="style.css?v=2.4">
+  <link rel="stylesheet" href="style.css?v=2.6">
 
   <!-- Structured Data (WebApplication, BreadcrumbList, FAQPage, ItemList) -->
   <script type="application/ld+json">
@@ -829,38 +829,47 @@
   <main class="app-view active" id="view-missions" style="padding-top: 5.5rem; min-height: 85vh;">
     <div class="view-container">
 
-      <!-- Editorial Header -->
-      <div class="weapons-editorial-header">
-        <span class="view-breadcrumbs">Story Campaign / Mission Hub / 100% Completion Tracker</span>
-        <h1 class="vehicles-main-title">GTA 6 Story Missions Guide: All 91 Missions in Order</h1>
-        <p class="vehicles-lead-subhead">
-          The complete, verified catalog of all 91 main story missions across Chapters 1 to 5 with exact source gameplay captures. Track your campaign progression, filter by protagonist (Jason, Lucia, Dual), and discover cheat codes unlocked upon finishing the story.
-        </p>
+      <!-- Polygon-Style Editorial Header & Featured Hero -->
+      <header class="polygon-editorial-header">
+        <div class="editorial-badge-row">
+          <span class="editorial-guide-pill">CAMPAIGN GUIDE</span>
+          <span class="editorial-live-pill">ALL 91 STORY MISSIONS</span>
+          <span class="editorial-live-pill">CHAPTERS 1 — 5</span>
+          <span class="editorial-live-pill">DIRECTOR MODE UNLOCK</span>
+        </div>
+        <h1 class="editorial-main-title">GTA 6 Story Missions Guide: All 91 Missions in Order</h1>
+        <p class="editorial-lead-subhead">The complete, verified catalog of all 91 main story campaign missions across Chapters 1 to 5 with authentic in-game source captures. Track your story progression, filter by protagonist (Jason, Lucia, Dual), and discover cheat codes unlocked upon beating the storyline.</p>
 
-        <!-- Technical Telemetry HUD Metrics -->
-        <div class="weapons-metrics-hud">
+        <!-- Featured Character Hero Image Frame -->
+        <div class="polygon-featured-frame">
+          <img src="./assets/gta6_hero_keyart.jpg" alt="GTA 6 Official Jason &amp; Lucia Campaign Key Artwork" class="polygon-featured-img" />
+          <span class="polygon-frame-credit">Story Campaign &bull; Jason &amp; Lucia</span>
+        </div>
+
+        <!-- Technical Telemetry HUD Metrics (5-Column Balanced Grid) -->
+        <div class="missions-metrics-hud">
           <div class="hud-stat-box">
             <span class="stat-number">91</span>
             <span class="stat-label">Total Missions</span>
           </div>
           <div class="hud-stat-box">
-            <span class="stat-number" style="color: #0ea5e9;">5 Chapters</span>
-            <span class="stat-label">Story Narrative</span>
+            <span class="stat-number">5</span>
+            <span class="stat-label">Story Chapters</span>
           </div>
           <div class="hud-stat-box">
-            <span class="stat-number" style="color: #ec4899;">19 Solo</span>
-            <span class="stat-label">Lucia Missions</span>
+            <span class="stat-number" style="color: #db2777;">19</span>
+            <span class="stat-label">Lucia Solo</span>
           </div>
           <div class="hud-stat-box">
-            <span class="stat-number" style="color: #06b6d4;">28 Solo</span>
-            <span class="stat-label">Jason Missions</span>
+            <span class="stat-number" style="color: #0891b2;">28</span>
+            <span class="stat-label">Jason Solo</span>
           </div>
           <div class="hud-stat-box">
-            <span class="stat-number" style="color: #9333ea;">44 Dual</span>
-            <span class="stat-label">Joint Operations</span>
+            <span class="stat-number" style="color: var(--accent-primary);">44</span>
+            <span class="stat-label">Dual Operations</span>
           </div>
         </div>
-      </div>
+      </header>
 
       <!-- Live Interactive Progress Tracker Card -->
       <div class="missions-progress-card">
