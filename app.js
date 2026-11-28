@@ -2071,7 +2071,6 @@ let baseTileLayers = {};
 document.addEventListener("DOMContentLoaded", () => {
   initThemeSwitcher();
   setupNavigation();
-  initSidebarController();
   renderCheats();
   setupCheatsEvents();
   setupMapFilterEvents();
@@ -2195,7 +2194,7 @@ function setupKeyboardShortcuts() {
 // --- Navigation ---
 function setupNavigation() {
   // Support both desktop navbar buttons and mobile bottom dock buttons
-  document.querySelectorAll(".nav-tab-btn, .mobile-dock-btn, .vt-sidebar-link").forEach(btn => {
+  document.querySelectorAll(".nav-tab-btn, .mobile-dock-btn").forEach(btn => {
     btn.addEventListener("click", (e) => {
       const view = btn.dataset.view;
       if (view) {
@@ -5170,91 +5169,5 @@ function initHeistMobileAndPresets() {
       slider.value = currentGrossTake;
       updateHeistCalculations();
     };
-  });
-}
-
-
-// --- SIDEBAR & MOBILE DRAWER CONTROLLER (VICE CITY DB STYLE) ---
-function initSidebarController() {
-  const hamburgerBtn = document.getElementById("vtHamburgerBtn");
-  const closeBtn = document.getElementById("vtSidebarCloseBtn");
-  const backdrop = document.getElementById("vtSidebarBackdrop");
-  const toggleBtn = document.getElementById("vtSidebarToggleBtn");
-  const sidebarThemeSelect = document.getElementById("sidebarThemeSelect");
-  const themeQuickBtn = document.getElementById("vtThemeQuickBtn");
-
-  // Restore saved desktop sidebar collapsed state
-  if (localStorage.getItem("vicetoolkit_sidebar_collapsed") === "true") {
-    document.body.classList.add("sidebar-collapsed");
-  }
-
-  // Hamburger open mobile drawer
-  if (hamburgerBtn) {
-    hamburgerBtn.addEventListener("click", () => {
-      document.body.classList.add("sidebar-open");
-      playUiSound("click");
-    });
-  }
-
-  // Close mobile drawer
-  function closeSidebar() {
-    document.body.classList.remove("sidebar-open");
-  }
-
-  if (closeBtn) closeBtn.addEventListener("click", closeSidebar);
-  if (backdrop) backdrop.addEventListener("click", closeSidebar);
-
-  // Toggle desktop sidebar collapse
-  if (toggleBtn) {
-    toggleBtn.addEventListener("click", () => {
-      const isCollapsed = document.body.classList.toggle("sidebar-collapsed");
-      try {
-        localStorage.setItem("vicetoolkit_sidebar_collapsed", isCollapsed ? "true" : "false");
-      } catch(e) {}
-      playUiSound("click");
-      // If map is open, invalidate leaflet size
-      if (typeof leafletMap !== "undefined" && leafletMap) {
-        setTimeout(() => leafletMap.invalidateSize(true), 300);
-      }
-    });
-  }
-
-  // Sync sidebar theme selector
-  if (sidebarThemeSelect) {
-    const savedTheme = localStorage.getItem("vicetoolkit_theme") || "editorial";
-    sidebarThemeSelect.value = savedTheme;
-    sidebarThemeSelect.addEventListener("change", function() {
-      const val = this.value;
-      document.documentElement.setAttribute("data-theme", val);
-      try {
-        localStorage.setItem("vicetoolkit_theme", val);
-      } catch(e) {}
-      // Sync other theme dropdowns
-      const mainThemeSelect = document.getElementById("themeSelect");
-      if (mainThemeSelect) mainThemeSelect.value = val;
-    });
-  }
-
-  // Quick theme toggle button in topbar
-  if (themeQuickBtn) {
-    themeQuickBtn.addEventListener("click", () => {
-      const current = document.documentElement.getAttribute("data-theme") || "editorial";
-      const next = current === "editorial" || current === "light" ? "dark" : "editorial";
-      document.documentElement.setAttribute("data-theme", next);
-      try {
-        localStorage.setItem("vicetoolkit_theme", next);
-      } catch(e) {}
-      if (sidebarThemeSelect) sidebarThemeSelect.value = next;
-      const mainThemeSelect = document.getElementById("themeSelect");
-      if (mainThemeSelect) mainThemeSelect.value = next;
-      playUiSound("click");
-    });
-  }
-
-  // Sidebar link clicks (auto close drawer on mobile)
-  document.querySelectorAll(".vt-sidebar-link").forEach(link => {
-    link.addEventListener("click", () => {
-      closeSidebar();
-    });
   });
 }
