@@ -15,6 +15,7 @@ Built with zero telemetry trackers, fast sub-50ms static asset delivery, and res
 | Module | Description | Live Tool |
 | :--- | :--- | :--- |
 | **GTA 6 Cheatsheet** | All 61 verified controller button sequences, 1-999 phone dialer inputs, and $250k money triggers. | [Access Cheats Database](https://vicetoolkit.com/) |
+| **GTA 6 Story Missions Hub** | All 91 verified story campaign missions across Chapters 1-5, protagonist filters (Jason, Lucia, Dual), and 100% completion checklist. | [Explore Story Missions](https://vicetoolkit.com/missions/) |
 | **Interactive Leonida Map** | High-resolution satellite map covering Vice City, Port Gellhorn, and 2,500+ dynamic points of interest. | [Launch Interactive Map](https://vicetoolkit.com/map/) |
 | **Vehicles & Supercars DB** | Real-world acceleration curves, top speed telemetry, handling tiers, and spawn coordinates for 75 vehicles. | [Explore Vehicles DB](https://vicetoolkit.com/vehicles/) |
 | **Weapons & Trunk Arsenal** | Firearm DPS stats, recoil impulse curves, concealed sidearms vs heavy vehicle trunk stashes. | [View Weapons Armory](https://vicetoolkit.com/weapons/) |
