@@ -7,7 +7,7 @@
   <script>
     (function(){
       var h = (window.location.hash || "").replace("#", "").toLowerCase().trim();
-      var v = ["cheats", "missions", "map", "vehicles", "weapons", "updates", "money", "faq", "heists"];
+      var v = ["cheats", "map", "vehicles", "weapons", "updates", "money", "faq", "heists"];
       if (v.indexOf(h) !== -1) {
         window.location.replace("/" + h + "/");
       }
@@ -36,7 +36,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
   
-  <link rel="stylesheet" href="style.css?v=2.2">
+  <link rel="stylesheet" href="style.css?v=2.7">
 
   <!-- Google Rich Snippet Schemas (WebApplication, FAQPage, BreadcrumbList) -->
   <script type="application/ld+json">
@@ -181,7 +181,6 @@
       <!-- Clean Text Tabs (Zero Emojis) -->
       <div class="nav-tabs" id="navTabsMenu">
         <a href="/" class="nav-tab-btn" data-view="cheats">Cheats</a>
-        <a href="/missions/" class="nav-tab-btn" data-view="missions">Missions</a>
         <a href="/map/" class="nav-tab-btn" data-view="map">Map</a>
         <a href="/vehicles/" class="nav-tab-btn active" data-view="vehicles">Vehicles</a>
         <a href="/weapons/" class="nav-tab-btn" data-view="weapons">Weapons</a>
@@ -1839,7 +1838,6 @@
     <div class="view-container">
       <nav class="footer-nav-links" aria-label="Footer Navigation">
         <a href="/" class="footer-nav-link">Cheatsheet</a>
-        <a href="/missions/" class="footer-nav-link">Story Missions</a>
         <a href="/map/" class="footer-nav-link">Interactive Map</a>
         <a href="/vehicles/" class="footer-nav-link">Vehicles DB</a>
         <a href="/weapons/" class="footer-nav-link">Weapons Hub</a>

@@ -2257,7 +2257,7 @@ function setupNavigation() {
 function handleUrlRouting() {
   const path = window.location.pathname.replace(/^\/+|\/+$/g, "").toLowerCase();
   const hash = window.location.hash.replace("#", "").toLowerCase().trim();
-  const valid = ["cheats", "missions", "map", "vehicles", "weapons", "heists", "updates", "money", "faq"];
+  const valid = ["cheats", "map", "vehicles", "weapons", "heists", "updates", "money", "faq"];
 
   // Automatically eliminate and redirect any hash-based links (e.g. #vehicles -> /vehicles/)
   if (valid.includes(hash)) {
@@ -2317,7 +2317,6 @@ function switchView(viewName, updateUrl = true) {
   // Dynamic SEO page title update
   const sectionTitles = {
     cheats: "GTA 6 Cheats: All 61 Controller Codes (PS5 & Xbox) [100% Tested Nov 2026]",
-    missions: "GTA 6 Story Missions Guide: All 91 Missions in Order (Walkthroughs & Rewards)",
     map: "GTA 6 Interactive Map: 2,532 Leonida Waypoints, Banks & Easter Eggs [Live GPS]",
     vehicles: "GTA 6 Vehicles Database: 75 Confirmed Cars, Supercars & Boats [Telemetry Specs]",
     weapons: "GTA 6 Weapons Database: All 24 Confirmed Firearms, Melee & Trunk Stash Loadouts",
