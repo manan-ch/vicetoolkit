@@ -7415,3 +7415,93 @@ input, select, textarea, button {
     padding-left: 2.85rem;
   }
 }
+
+
+/* ==========================================================================
+   HUB HERO BANNER & BREADCRUMBS SYSTEM (COMPETITOR MATCHED)
+   ========================================================================== */
+
+.hub-breadcrumb-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #64748b;
+  margin: 0.75rem 0 0.85rem 0;
+  letter-spacing: 0.02em;
+}
+
+.hub-breadcrumb-bar .crumb-link {
+  color: #64748b;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.hub-breadcrumb-bar .crumb-link:hover {
+  color: #f43f5e;
+}
+
+.hub-breadcrumb-bar .crumb-sep {
+  color: #cbd5e1;
+  font-size: 0.75rem;
+}
+
+.hub-breadcrumb-bar .crumb-current {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.hub-hero-banner {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 5;
+  max-height: 340px;
+  border-radius: 14px;
+  overflow: hidden;
+  margin: 0 0 1.75rem 0;
+  background: #0f172a;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow: 0 10px 25px -8px rgba(15, 23, 42, 0.12), 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+.hub-banner-media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hub-hero-banner:hover .hub-banner-media {
+  transform: scale(1.02);
+}
+
+.hub-title-accent-bar {
+  width: 54px;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #f43f5e 0%, #ec4899 50%, #06b6d4 100%);
+  margin: 0.65rem 0 1rem 0;
+}
+
+@media (max-width: 768px) {
+  .hub-hero-banner {
+    aspect-ratio: 16 / 6;
+    border-radius: 12px;
+    margin-bottom: 1.35rem;
+  }
+  .hub-title-accent-bar {
+    width: 44px;
+    height: 3.5px;
+    margin: 0.5rem 0 0.85rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .hub-hero-banner {
+    aspect-ratio: 16 / 7;
+    border-radius: 10px;
+    margin-bottom: 1.15rem;
+  }
+}
