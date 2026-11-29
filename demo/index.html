@@ -32,9 +32,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   
   <!-- Leaflet Interactive Map Engine CSS -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" media="print" onload="this.media='all'" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" media="print" onload="this.media='all'" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" media="print" onload="this.media='all'" />
   
   <link rel="stylesheet" href="style.css?v=2.7">
 
@@ -254,7 +254,11 @@
         <!-- Right Column: Official Visual Key Artwork -->
         <div class="hero-art-col">
           <div class="hero-art-frame">
-            <img src="./assets/gta6_hero_cinematic.jpg" alt="GTA 6 Cinematic Supercar &amp; Vice City Skyline" class="hero-art-img" />
+            <picture>
+              <source type="image/webp" media="(max-width: 640px)" srcset="./assets/gta6_hero_cinematic_mobile.webp">
+              <source type="image/webp" srcset="./assets/gta6_hero_cinematic.webp">
+              <img src="./assets/gta6_hero_cinematic.jpg" alt="GTA 6 Cinematic Supercar &amp; Vice City Skyline" class="hero-art-img" width="520" height="290" fetchpriority="high" decoding="async" />
+            </picture>
             <div class="hero-art-overlay"></div>
             <span class="hero-art-tag">Vice City 2026</span>
           </div>
@@ -3301,10 +3305,10 @@
   </footer>
 
   <!-- Leaflet Interactive Map & MarkerCluster Scripts -->
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-  <script src="./assets/leonida_markers.js"></script>
-  <script src="app.js?v=2.2"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" defer></script>
+  <script src="./assets/leonida_markers.js" defer></script>
+  <script src="app.js?v=2.2" defer></script>
 
   <script>
     document.addEventListener("DOMContentLoaded", function() {

@@ -3227,7 +3227,7 @@ body {
   /* Show Native-App Style Bottom Navigation Dock */
   .mobile-bottom-dock {
     display: grid;
-    grid-template-columns: repeat(7, 1fr);
+    grid-template-columns: repeat(8, 1fr);
     position: fixed;
     bottom: 0;
     left: 0;
@@ -7503,5 +7503,97 @@ input, select, textarea, button {
     aspect-ratio: 16 / 7;
     border-radius: 10px;
     margin-bottom: 1.15rem;
+  }
+}
+
+
+/* ==========================================================================
+   MOBILE PERFORMANCE & RESPONSIVENESS ENHANCEMENTS (PAGESPEED OPTIMIZED)
+   ========================================================================== */
+
+/* Skip layout calculation for inactive views */
+.app-view:not(.active) {
+  content-visibility: hidden;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 74px !important;
+  }
+  
+  .view-container {
+    padding: 16px 14px 44px;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Hardware performance: simplify ambient blur on mobile devices */
+  .hero-ambient-orb {
+    animation: none !important;
+    filter: blur(40px) !important;
+    opacity: 0.28 !important;
+  }
+  .orb-pink { width: 180px !important; height: 180px !important; }
+  .orb-cyan { width: 190px !important; height: 190px !important; }
+  .orb-purple { width: 140px !important; height: 140px !important; }
+  
+  .cinematic-hero-card {
+    padding: 1.35rem 1rem !important;
+    margin: 0.75rem 0 1.5rem 0 !important;
+    gap: 1.25rem !important;
+    border-radius: 14px !important;
+  }
+  
+  .hero-main-heading {
+    font-size: 1.65rem !important;
+    line-height: 1.15 !important;
+  }
+  
+  .text-tagline-white {
+    font-size: 1.1rem !important;
+  }
+  
+  .hero-sub-text {
+    font-size: 0.88rem !important;
+    margin-bottom: 1.2rem !important;
+    line-height: 1.5 !important;
+  }
+  
+  .hero-search-wrapper {
+    margin-bottom: 1.15rem !important;
+  }
+  
+  .hero-search-box {
+    font-size: 0.88rem !important;
+    padding: 0.8rem 0.85rem 0.8rem 2.6rem !important;
+    border-radius: 10px !important;
+  }
+  
+  .hero-search-icon {
+    left: 0.85rem !important;
+    width: 17px !important;
+    height: 17px !important;
+  }
+  
+  .hero-jump-pills {
+    gap: 0.4rem !important;
+  }
+  
+  .hero-pill-btn {
+    font-size: 0.76rem !important;
+    padding: 0.35rem 0.65rem !important;
+    border-radius: 6px !important;
+  }
+  
+  /* Touch target optimization for bottom mobile dock */
+  .mobile-dock-btn {
+    padding: 6px 1px 4px !important;
+  }
+  .mobile-dock-btn .dock-svg {
+    width: 18px !important;
+    height: 18px !important;
+  }
+  .mobile-dock-btn span {
+    font-size: 0.52rem !important;
   }
 }
