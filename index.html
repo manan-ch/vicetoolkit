@@ -197,20 +197,60 @@
        ========================================================================= -->
   <section class="app-view active" id="view-cheats">
     <div class="view-container">
-      <!-- Clean Tactical Intelligence Header & Featured Hero -->
-      <header class="polygon-editorial-header">
-        <h1 class="editorial-main-title">GTA 6 Cheats &amp; Secret Codes: All 61 Controller Inputs (PS5 &amp; Xbox)</h1>
-        <p class="editorial-lead-subhead">Verified GTA 6 controller button sequences, $250,000 liquid cash cheat, weapon loadout spawns, and wanted level modifiers for PS5 &amp; Xbox Series X|S.</p>
+      <!-- Framed Cinematic Animated Gaming Hero Stage -->
+      <div class="cinematic-hero-card">
+        <!-- Ambient Animated Glow Orbs (Pure CSS Hardware-Accelerated) -->
+        <div class="hero-ambient-orb orb-pink"></div>
+        <div class="hero-ambient-orb orb-cyan"></div>
+        <div class="hero-ambient-orb orb-purple"></div>
 
-        
+        <!-- Perspective Neon Grid -->
+        <div class="hero-perspective-grid"></div>
 
+        <!-- Left Column: Headlines, Search & Quick Links -->
+        <div class="hero-content-col">
+          <div class="hero-live-badge-wrap">
+            <span class="hero-pulse-dot"></span>
+            <span>GTA 6 TACTICAL HUB &bull; PS5 &amp; XBOX</span>
+          </div>
 
-        <!-- Featured Character Hero Image Frame -->
-        <div class="polygon-featured-frame">
-          <img src="./assets/gta6_hero_keyart.jpg" alt="GTA 6 Official Jason &amp; Lucia Key Artwork" class="polygon-featured-img" />
-          <span class="polygon-frame-credit">Official Key Artwork &bull; Rockstar Games</span>
+          <h1 class="hero-main-heading">
+            <span class="text-gradient-vice">VICE TOOLKIT 6</span>
+            <span class="text-tagline-white">GTA 6 Cheats &amp; Tactical Companion</span>
+          </h1>
+
+          <p class="hero-sub-text">
+            All 61 verified controller button inputs, 2,532 interactive Leonida GPS waypoints, $250,000 liquid cash cheat codes, and comprehensive weapon &amp; vehicle databases for PS5 &amp; Xbox Series X|S.
+          </p>
+
+          <!-- Interactive Search inside Hero -->
+          <div class="hero-search-wrapper">
+            <svg class="hero-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" class="hero-search-box" id="heroCheatSearch" placeholder="Search 61 cheats instantly (e.g. invincibility, cash, weapons, cheetah)..." autocomplete="off">
+          </div>
+
+          <!-- Quick Jump Badges -->
+          <div class="hero-jump-pills">
+            <a href="#cheats-grid" class="hero-pill-btn pill-highlight" onclick="const el = document.getElementById('appCheatSearch'); if (el) { el.scrollIntoView({ behavior: 'smooth' }); el.focus(); } return false;">🎮 61 Controller Cheats</a>
+            <a href="/map/" class="hero-pill-btn">🗺️ 2,532 Map Points</a>
+            <a href="/vehicles/" class="hero-pill-btn">🚗 75 Vehicles DB</a>
+            <a href="/weapons/" class="hero-pill-btn">🔫 24 Weapons</a>
+            <a href="/heists/" class="hero-pill-btn">🧮 Heist Calculator</a>
+          </div>
         </div>
-      </header>
+
+        <!-- Right Column: Official Visual Key Artwork -->
+        <div class="hero-art-col">
+          <div class="hero-art-frame">
+            <img src="./assets/gta6_hero_keyart.jpg" alt="GTA 6 Jason &amp; Lucia Key Artwork" class="hero-art-img" />
+            <div class="hero-art-overlay"></div>
+            <span class="hero-art-tag">Leonida 2026</span>
+          </div>
+        </div>
+      </div>
 
       
 
@@ -3255,5 +3295,22 @@
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
   <script src="./assets/leonida_markers.js"></script>
   <script src="app.js?v=2.2"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const heroSearch = document.getElementById("heroCheatSearch");
+      const mainSearch = document.getElementById("appCheatSearch");
+      if (heroSearch && mainSearch) {
+        heroSearch.addEventListener("input", function() {
+          mainSearch.value = this.value;
+          mainSearch.dispatchEvent(new Event("input", { bubbles: true }));
+        });
+        mainSearch.addEventListener("input", function() {
+          if (heroSearch.value !== this.value) {
+            heroSearch.value = this.value;
+          }
+        });
+      }
+    });
+  </script>
 </body>
 </html>
