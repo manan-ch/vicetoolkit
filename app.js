@@ -2316,12 +2316,12 @@ function switchView(viewName, updateUrl = true) {
 
   // Dynamic SEO page title update
   const sectionTitles = {
-    cheats: "GTA 6 Cheats: All 61 Controller Codes (PS5 & Xbox) [100% Tested Nov 2026]",
+    cheats: "GTA 6 Cheats: All 61 Controller Codes (PS5 & Xbox) [100% Tested Dec 2026]",
     map: "GTA 6 Interactive Map: 2,532 Leonida Waypoints, Banks & Easter Eggs [Live GPS]",
     vehicles: "GTA 6 Vehicles Database: 75 Confirmed Cars, Supercars & Boats [Telemetry Specs]",
     weapons: "GTA 6 Weapons Database: All 24 Confirmed Firearms, Melee & Trunk Stash Loadouts",
     heists: "GTA 6 Heist & Robbery Calculator: Payouts, Crews & Escape Routes [Live Tool]",
-    updates: "GTA 6 Live Patch Notes & Hotfix Tracker: Official Rockstar Changelogs (Patch 1.0.2)",
+    updates: "GTA 6 Live Patch Notes & Update Tracker: Official Rockstar Changelogs (TU 930.087.001 / v1.003)",
     money: "GTA 6 Money & Economy Guide: Fast Cash Heists, Stocks & Businesses",
     faq: "GTA 6 Documentation & Mechanics Guide: DualSense, Fuel & Trunk Stash"
   };
