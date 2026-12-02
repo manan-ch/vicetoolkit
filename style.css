@@ -7688,56 +7688,11 @@ input, select, textarea, button {
   line-height: 1.5;
 }
 
-.cross-hub-section {
-  margin: 2.5rem 0 0.5rem 0;
-  padding-top: 2rem;
-  border-top: 1px solid var(--border-subtle);
-}
-
-.cross-hub-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 0.85rem;
-  margin-top: 1rem;
-}
-
-.cross-hub-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-  padding: 1rem 1.1rem;
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: 12px;
-  text-decoration: none;
-  color: inherit;
-  transition: all 0.18s ease;
-}
-
-.cross-hub-card:hover {
-  border-color: var(--accent-primary);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(225, 29, 72, 0.08);
-}
-
-.cross-hub-title {
-  font-size: 0.95rem;
-  font-weight: 800;
-  color: var(--text-primary);
-}
-
-.cross-hub-sub {
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  line-height: 1.4;
-}
-
 @media (max-width: 640px) {
   .seo-directory-section {
     padding: 1.25rem 1rem;
   }
-  .seo-directory-grid,
-  .cross-hub-grid {
+  .seo-directory-grid {
     grid-template-columns: 1fr;
   }
 }
