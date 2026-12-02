@@ -3256,6 +3256,7 @@ body {
     background: transparent;
     border: none;
     color: var(--text-muted);
+    text-decoration: none;
     cursor: pointer;
     padding: 5px 1px;
     transition: all 0.15s ease;
@@ -7595,5 +7596,148 @@ input, select, textarea, button {
   }
   .mobile-dock-btn span {
     font-size: 0.52rem !important;
+  }
+}
+
+
+/* ==========================================================================
+   STANDALONE SEO CONTENT DIRECTORIES & CROSS-HUB INTERNAL LINKING
+   ========================================================================== */
+.seo-directory-section {
+  margin-top: 2.5rem;
+  padding: 2rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+.seo-directory-header {
+  margin-bottom: 1.5rem;
+}
+
+.seo-directory-kicker {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+  margin-bottom: 0.35rem;
+}
+
+.seo-directory-title {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0 0 0.4rem 0;
+}
+
+.seo-directory-desc {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.seo-directory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.seo-dir-card {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 1.15rem;
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+
+.seo-dir-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-active);
+}
+
+.seo-dir-card h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0 0 0.35rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.seo-dir-count {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.18rem 0.5rem;
+  border-radius: 999px;
+  background: rgba(225, 29, 72, 0.1);
+  color: var(--accent-primary);
+  white-space: nowrap;
+}
+
+.seo-dir-card p {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.cross-hub-section {
+  margin: 2.5rem 0 0.5rem 0;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.cross-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.cross-hub-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1rem 1.1rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.18s ease;
+}
+
+.cross-hub-card:hover {
+  border-color: var(--accent-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(225, 29, 72, 0.08);
+}
+
+.cross-hub-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.cross-hub-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+@media (max-width: 640px) {
+  .seo-directory-section {
+    padding: 1.25rem 1rem;
+  }
+  .seo-directory-grid,
+  .cross-hub-grid {
+    grid-template-columns: 1fr;
   }
 }

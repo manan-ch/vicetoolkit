@@ -2297,6 +2297,12 @@ function handleUrlRouting() {
 }
 
 function switchView(viewName, updateUrl = true) {
+  const targetSection = document.getElementById(`view-${viewName}`);
+  if (!targetSection) {
+    window.location.href = viewName === "cheats" ? "/" : `/${viewName}/`;
+    return;
+  }
+
   activeView = viewName;
   playUiSound("click");
   document.querySelectorAll(".nav-tab-btn, .mobile-dock-btn").forEach(btn => {
@@ -2306,9 +2312,9 @@ function switchView(viewName, updateUrl = true) {
     view.classList.toggle("active", view.id === `view-${viewName}`);
   });
 
-  // Clean URL update without '#'
+  // Clean URL update without '#' or duplicate /cheats/
   if (updateUrl) {
-    const cleanPath = viewName === "cheats" ? "/cheats/" : `/${viewName}/`;
+    const cleanPath = viewName === "cheats" ? "/" : `/${viewName}/`;
     if (window.location.pathname !== cleanPath) {
       window.history.pushState({ view: viewName }, "", cleanPath);
     }
@@ -3193,6 +3199,10 @@ window.selectSearchResultById = selectSearchResultById;
 
 function jumpToWeaponLocation(markerId, weaponSlug) {
   playUiSound("click");
+  if (!document.getElementById("view-map")) {
+    window.location.href = `/map/?loc=${markerId}`;
+    return;
+  }
   const allLocs = window.LEONIDA_MARKERS || [];
   const marker = allLocs.find(m => m.id === markerId);
   const weapon = typeof weaponsDatabase !== "undefined" ? weaponsDatabase.find(w => w.id === weaponSlug) : null;
@@ -5032,6 +5042,10 @@ function updateHeistCalculations() {
 
 function jumpToHeistLocation(markerId) {
   playUiSound("click");
+  if (!document.getElementById("view-map")) {
+    window.location.href = `/map/?loc=${markerId}`;
+    return;
+  }
   const allLocs = window.LEONIDA_MARKERS || [];
   const marker = allLocs.find(m => m.id === markerId);
   const target = heistTargets.find(t => t.markerId === markerId);
