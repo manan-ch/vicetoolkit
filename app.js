@@ -2322,7 +2322,7 @@ function switchView(viewName, updateUrl = true) {
 
   // Dynamic SEO page title update
   const sectionTitles = {
-    cheats: "GTA 6 Cheats: All 61 Controller Codes (PS5 & Xbox) [100% Tested Dec 2026]",
+    cheats: "GTA 6 Cheats & Safe Codes: 61 Working Inputs (PS5/Xbox)",
     map: "GTA 6 Interactive Map: 2,532 Leonida Waypoints, Banks & Easter Eggs [Live GPS]",
     vehicles: "GTA 6 Vehicles Database: 75 Confirmed Cars, Supercars & Boats [Telemetry Specs]",
     weapons: "GTA 6 Weapons Database: All 24 Confirmed Firearms, Melee & Trunk Stash Loadouts",
