@@ -5184,3 +5184,106 @@ function initHeistMobileAndPresets() {
     };
   });
 }
+
+
+// =========================================================================
+// DIRECTORY CARD INTERACTIVE MAP & FILTER BRIDGES
+// =========================================================================
+function focusMapRegionCard(locId) {
+  playUiSound("click");
+  const mapBox = document.getElementById("mapCanvasViewport");
+  if (mapBox) {
+    mapBox.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+  setTimeout(() => {
+    if (!leafletMap && typeof initLeafletMap === "function") {
+      initLeafletMap();
+    }
+    if (typeof focusLocation === "function") {
+      focusLocation(locId, true);
+    }
+  }, 220);
+}
+window.focusMapRegionCard = focusMapRegionCard;
+
+function focusMapPinCoords(lat, lng, zoom, title, sector, desc) {
+  playUiSound("click");
+  const mapBox = document.getElementById("mapCanvasViewport");
+  if (mapBox) {
+    mapBox.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+  setTimeout(() => {
+    if (!leafletMap && typeof initLeafletMap === "function") {
+      initLeafletMap();
+    }
+    if (!leafletMap) return;
+    leafletMap.flyTo([lat, lng], zoom || 15, { duration: 1.0 });
+    setTimeout(() => {
+      const popupHtml = `
+        <div class="popup-tag-badge" style="background:#e11d4822; color:#fb7185; border:1px solid #e11d4855;">
+          📍 ${escapeHtml(sector || "LEONIDA SECRET")}
+        </div>
+        <div class="popup-title">${escapeHtml(title)}</div>
+        <div class="popup-region">GPS: [${lat.toFixed(4)}, ${lng.toFixed(4)}]</div>
+        <p class="popup-desc">${escapeHtml(desc || "")}</p>
+      `;
+      L.popup()
+        .setLatLng([lat, lng])
+        .setContent(popupHtml)
+        .openOn(leafletMap);
+    }, 850);
+  }, 220);
+}
+window.focusMapPinCoords = focusMapPinCoords;
+
+function filterMapLayerFromCard(group, catQuery) {
+  playUiSound("click");
+  const mapBox = document.getElementById("mapCanvasViewport");
+  if (mapBox) {
+    mapBox.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+  setTimeout(() => {
+    if (!leafletMap && typeof initLeafletMap === "function") {
+      initLeafletMap();
+    }
+    const items = document.querySelectorAll("#mapCategoryList .pin-toggle-item");
+    if (items.length > 0 && typeof renderAllMapMarkers === "function") {
+      items.forEach(item => {
+        const isMatch = item.dataset.group === group;
+        item.classList.toggle("active", isMatch);
+        item.classList.toggle("inactive", !isMatch);
+        const cb = item.querySelector(".pin-toggle-checkbox");
+        if (cb) cb.textContent = isMatch ? "✓" : "";
+      });
+      if (typeof activeMapGroups !== "undefined" && activeMapGroups instanceof Set) {
+        activeMapGroups.clear();
+        activeMapGroups.add(group);
+      }
+      renderAllMapMarkers(catQuery || "");
+    }
+    const searchInput = document.getElementById("mapLocationSearch");
+    if (searchInput) {
+      searchInput.value = catQuery || "";
+    }
+    triggerToast(`Filtered Live Map: ${catQuery || group.toUpperCase()}`);
+  }, 220);
+}
+window.filterMapLayerFromCard = filterMapLayerFromCard;
+
+function jumpVehicleFilterFromCard(category) {
+  playUiSound("click");
+  const toolbar = document.querySelector(".vehicles-toolbar");
+  if (toolbar) toolbar.scrollIntoView({ behavior: "smooth", block: "start" });
+  const btn = document.querySelector(`.v-filter-btn[data-category="${category}"]`);
+  if (btn) btn.click();
+}
+window.jumpVehicleFilterFromCard = jumpVehicleFilterFromCard;
+
+function jumpWeaponFilterFromCard(category) {
+  playUiSound("click");
+  const toolbar = document.querySelector(".weapons-toolbar");
+  if (toolbar) toolbar.scrollIntoView({ behavior: "smooth", block: "start" });
+  const btn = document.querySelector(`.w-filter-btn[data-category="${category}"]`);
+  if (btn) btn.click();
+}
+window.jumpWeaponFilterFromCard = jumpWeaponFilterFromCard;
