@@ -7585,6 +7585,12 @@ input, select, textarea, button {
     padding: 0.35rem 0.65rem !important;
     border-radius: 6px !important;
   }
+
+  .hero-art-frame {
+    aspect-ratio: 21 / 8 !important;
+    max-height: 135px !important;
+    border-radius: 10px !important;
+  }
   
   /* Touch target optimization for bottom mobile dock */
   .mobile-dock-btn {

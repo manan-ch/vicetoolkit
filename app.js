@@ -1,9 +1,9 @@
 // ==========================================================================
 // VICETOOLKIT - CLEAN EDITORIAL ENGINE & LOGIC
-// 19 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
+// 26 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
 // ==========================================================================
 
-// --- Complete Verified Cheat Database (19 Confirmed Sequences) ---
+// --- Complete Verified Cheat Database (26 Confirmed Sequences) ---
 
 const cheatsData = [
   {
@@ -42,9 +42,9 @@ const cheatsData = [
     category: "wanted",
     desc: "Raises your wanted level",
     unlock: "Lose a 3-star wanted level 50 times",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "DOWN", "RIGHT", "DOWN", "UP", "RIGHT", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "DOWN", "RIGHT", "DOWN", "UP", "RIGHT", "UP"] }
   },
   {
     id: "unlimited-focus",
@@ -83,8 +83,8 @@ const cheatsData = [
     desc: "Adds body armor to your loadout",
     unlock: "Complete 100 workouts",
     isTbd: false,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "UP", "LEFT", "RIGHT", "LEFT", "RIGHT"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "UP", "LEFT", "RIGHT", "LEFT", "RIGHT"] }
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "UP", "LEFT", "UP", "UP", "UP", "UP", "UP", "DOWN", "DOWN"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "UP", "LEFT", "UP", "UP", "UP", "UP", "UP", "DOWN", "DOWN"] }
   },
   {
     id: "repair-vehicle",
@@ -142,9 +142,9 @@ const cheatsData = [
     category: "combat",
     desc: "Adds all explosive weapons to your loadout with full ammo",
     unlock: "Throw 100 grenades",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["RIGHT", "UP", "LEFT", "UP", "RIGHT", "UP", "LEFT", "UP", "LEFT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["RIGHT", "UP", "LEFT", "UP", "RIGHT", "UP", "LEFT", "UP", "LEFT"] }
   },
   {
     id: "incendiary-ammo",
@@ -462,9 +462,9 @@ const cheatsData = [
     category: "world",
     desc: "Applies a golden filter with a wide aspect ratio",
     unlock: "Spend 4 hours holding hands",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "UP", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "UP", "UP"] }
   },
   {
     id: "powdered-sugar",
@@ -522,9 +522,9 @@ const cheatsData = [
     category: "world",
     desc: "Applies a videotape-style filter",
     unlock: "Complete 50 activities with your partner",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "RIGHT", "DOWN"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "RIGHT", "DOWN"] }
   },
   {
     id: "dark-mirror",
@@ -532,9 +532,9 @@ const cheatsData = [
     category: "world",
     desc: "Flips the world upside down and turns it black",
     unlock: "Make $500,000 selling vehicles",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "RIGHT", "LEFT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "RIGHT", "LEFT"] }
   },
   {
     id: "migraine",
@@ -562,9 +562,9 @@ const cheatsData = [
     category: "world",
     desc: "Turns the world purple and yellow with sparkling highlights",
     unlock: "Find all 24 collectible cards for the Vice City Flamingos",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "DOWN", "RIGHT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "DOWN", "RIGHT"] }
   },
   {
     id: "fast-forward",
@@ -582,9 +582,9 @@ const cheatsData = [
     category: "world",
     desc: "Applies a fisheye filter",
     unlock: "Catch 100 fish",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "LEFT", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "LEFT", "UP"] }
   },
   {
     id: "faded-glory",
@@ -592,9 +592,9 @@ const cheatsData = [
     category: "world",
     desc: "Applies a color CRT TV filter",
     unlock: "Rob 50 stores with your partner",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "LEFT", "RIGHT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "LEFT", "RIGHT"] }
   },
   {
     id: "pixel-art",
