@@ -31,7 +31,7 @@ const cheatsData = [
     title: "Escalate Wanted Heat Level",
     category: "wanted",
     desc: "Raises your level of heat across the map",
-    unlock: "TBD",
+    unlock: "Complete the Main Story (91 Missions)",
     isTbd: false,
     ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "DOWN", "RIGHT", "DOWN", "UP", "DOWN", "UP"] },
     xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "DOWN", "RIGHT", "DOWN", "UP", "DOWN", "UP"] }
@@ -51,7 +51,7 @@ const cheatsData = [
     title: "Unlimited Operational Focus",
     category: "player",
     desc: "Focus never runs out",
-    unlock: "TBD",
+    unlock: "Complete the Main Story (91 Missions)",
     isTbd: false,
     ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "UP", "UP", "DOWN", "UP", "DOWN", "UP", "DOWN", "UP", "RIGHT"] },
     xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "UP", "UP", "DOWN", "UP", "DOWN", "UP", "DOWN", "UP", "RIGHT"] }
@@ -191,7 +191,7 @@ const cheatsData = [
     title: "Superhuman Attack Force (Super Punch)",
     category: "combat",
     desc: "Bullets and melee attacks launch targets on impact",
-    unlock: "TBD",
+    unlock: "Complete the Main Story (91 Missions)",
     isTbd: false,
     ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "UP", "LEFT", "LEFT", "RIGHT", "DOWN", "DOWN", "UP", "DOWN"] },
     xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "UP", "LEFT", "LEFT", "RIGHT", "DOWN", "DOWN", "UP", "DOWN"] }
@@ -201,7 +201,7 @@ const cheatsData = [
     title: "Kinetic Exploding Throwables",
     category: "combat",
     desc: "Sports balls explode on impact",
-    unlock: "TBD",
+    unlock: "Complete the Main Story (91 Missions)",
     isTbd: false,
     ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "UP", "LEFT", "LEFT", "RIGHT", "DOWN", "DOWN", "UP", "RIGHT"] },
     xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "UP", "LEFT", "LEFT", "RIGHT", "DOWN", "DOWN", "UP", "RIGHT"] }
@@ -2259,6 +2259,11 @@ function handleUrlRouting() {
   const hash = window.location.hash.replace("#", "").toLowerCase().trim();
   const valid = ["cheats", "map", "vehicles", "weapons", "heists", "updates", "money", "faq"];
 
+  // Standalone sub-routes (/codes/, /guides/*) handle their own static SSR DOM cleanly
+  if (path === "codes" || path.startsWith("guides/") || path === "guides") {
+    return;
+  }
+
   // Automatically eliminate and redirect any hash-based links (e.g. #vehicles -> /vehicles/)
   if (valid.includes(hash)) {
     const targetPath = `/${hash}/`;
@@ -2320,21 +2325,21 @@ function switchView(viewName, updateUrl = true) {
     }
   }
 
-  // Dynamic SEO page title update
+  // Preserve SSR <title> during initial load; only update title on interactive SPA view switches
   const sectionTitles = {
-    cheats: "GTA 6 Cheats & Safe Codes: 61 Working Inputs (PS5/Xbox)",
-    map: "GTA 6 Interactive Map: 2,532 Leonida Waypoints, Banks & Easter Eggs [Live GPS]",
-    vehicles: "GTA 6 Vehicles Database: 75 Confirmed Cars, Supercars & Boats [Telemetry Specs]",
-    weapons: "GTA 6 Weapons Database: All 24 Confirmed Firearms, Melee & Trunk Stash Loadouts",
-    heists: "GTA 6 Heist & Robbery Calculator: Payouts, Crews & Escape Routes [Live Tool]",
-    updates: "GTA 6 Live Patch Notes & Update Tracker: Official Rockstar Changelogs (TU 930.087.001 / v1.003)",
-    money: "GTA 6 Money & Economy Guide: Fast Cash Heists, Stocks & Businesses",
-    faq: "GTA 6 Documentation & Mechanics Guide: DualSense, Fuel & Trunk Stash"
+    cheats: "GTA 6 Cheats & Safe Codes: 33 Working + 21 Vaults (PS5/Xbox)",
+    map: "GTA 6 Interactive Map: All 2,532 Leonida Locations",
+    vehicles: "GTA 6 Vehicles List: All 75 Cars, Speeds & Locations",
+    weapons: "GTA 6 Weapons List: All 24 Guns, Stats & Spawns",
+    heists: "GTA 6 Heist Calculator: Net Payouts & Crew Cuts",
+    updates: "GTA 6 Patch Notes: TU 930.087.001 (v01.003.000) Tracker",
+    money: "GTA 6 Money Guide: Fast Cash, Exploits & Real Estate",
+    faq: "GTA 6 Mechanics & Tech Guide: DualSense, Trunk & Fuel"
   };
   if (viewName === "weapons") {
     renderWeapons();
   }
-  if (sectionTitles[viewName]) {
+  if (updateUrl && sectionTitles[viewName]) {
     document.title = sectionTitles[viewName];
   }
 
@@ -2420,7 +2425,7 @@ function renderSingleCheatCard(cheat, container, isLocked) {
   let copyLabel = "Copy Input";
   
   if (isLocked) {
-    keysHtml = `<span class="key-step-btn tbd-locked-badge">🔒 Progression Locked &bull; Complete Milestone to Unlock</span>`;
+    keysHtml = `<span class="key-step-btn tbd-locked-badge">⏳ Challenge Lock &bull; Code Input Pending Verification</span>`;
     copyCode = `Unlock Requirement: ${cheat.unlock}`;
     copyLabel = "Copy Req";
   } else {
