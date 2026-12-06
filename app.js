@@ -1,9 +1,9 @@
 // ==========================================================================
 // VICETOOLKIT - CLEAN EDITORIAL ENGINE & LOGIC
-// 26 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
+// 30 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
 // ==========================================================================
 
-// --- Complete Verified Cheat Database (26 Confirmed Sequences) ---
+// --- Complete Verified Cheat Database (30 Confirmed Sequences) ---
 
 const cheatsData = [
   {
@@ -72,9 +72,9 @@ const cheatsData = [
     category: "player",
     desc: "Adds a parachute to your loadout",
     unlock: "Complete 50 skydives or base jumps from 300 feet or higher",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["RIGHT", "UP", "LEFT", "UP", "RIGHT", "UP", "LEFT", "UP", "RIGHT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["RIGHT", "UP", "LEFT", "UP", "RIGHT", "UP", "LEFT", "UP", "RIGHT"] }
   },
   {
     id: "body-armor",
@@ -92,9 +92,9 @@ const cheatsData = [
     category: "player",
     desc: "Fully repairs your current vehicle",
     unlock: "Get 1st place in 10 races at Gellhorn Raceway, Thrillbilly Mud Club, and Boone Speedway",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["RIGHT", "DOWN", "DOWN", "RIGHT", "DOWN", "RIGHT", "RIGHT", "DOWN"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["RIGHT", "DOWN", "DOWN", "RIGHT", "DOWN", "RIGHT", "RIGHT", "DOWN"] }
   },
   {
     id: "unlimited-nitrous",
@@ -102,9 +102,9 @@ const cheatsData = [
     category: "player",
     desc: "Nitrous and fuel never runs out on vehicles",
     unlock: "Complete 50 stunt jumps",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["RIGHT", "DOWN", "DOWN", "RIGHT", "DOWN", "RIGHT", "RIGHT", "LEFT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["RIGHT", "DOWN", "DOWN", "RIGHT", "DOWN", "RIGHT", "RIGHT", "LEFT"] }
   },
   {
     id: "max-ammo",
@@ -372,9 +372,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Haunters Rhino Tank",
     unlock: "Complete all survival challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "LEFT", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "LEFT", "UP"] }
   },
   {
     id: "maibatsu-sanchez",
@@ -2498,8 +2498,8 @@ function renderCheats() {
     }
   });
 
-  // Sort unlocked so top priority codes ($250k, Drunk, Repair, Max Health, Lower Wanted) lead row 1
-  const topPriority = ["cash-250-000", "drunk", "repair-vehicle", "max-health-armor", "lower-wanted-level", "super-jump", "fast-run", "swim-boost"];
+  // Sort unlocked so top priority codes ($250k, Drunk, Repair, Parachute, Nitrous, Rhino Tank) lead row 1
+  const topPriority = ["cash-250-000", "drunk", "repair-vehicle", "parachute", "unlimited-nitrous", "haunters-rhino-tank", "max-health-armor", "lower-wanted-level", "super-jump", "fast-run", "swim-boost"];
   unlocked.sort((a, b) => {
     const aIdx = topPriority.indexOf(a.id);
     const bIdx = topPriority.indexOf(b.id);
