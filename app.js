@@ -1,9 +1,9 @@
 // ==========================================================================
 // VICETOOLKIT - CLEAN EDITORIAL ENGINE & LOGIC
-// 30 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
+// 33 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
 // ==========================================================================
 
-// --- Complete Verified Cheat Database (30 Confirmed Sequences) ---
+// --- Complete Verified Cheat Database (33 Confirmed Sequences) ---
 
 const cheatsData = [
   {
@@ -172,9 +172,9 @@ const cheatsData = [
     category: "combat",
     desc: "Adds a Mason & Keen Shortstraw to your loadout that fires explosive shells",
     unlock: "Hit 100 enemies with explosive damage",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "UP", "RIGHT", "DOWN", "LEFT", "DOWN", "UP", "RIGHT", "DOWN", "LEFT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "UP", "RIGHT", "DOWN", "LEFT", "DOWN", "UP", "RIGHT", "DOWN", "LEFT"] }
   },
   {
     id: "haunters-h-at",
@@ -212,9 +212,9 @@ const cheatsData = [
     category: "combat",
     desc: "Vehicle collisions launch targets",
     unlock: "Kill 25 enemies with a vehicle",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "UP", "LEFT", "LEFT", "RIGHT", "DOWN", "LEFT", "UP", "DOWN"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "UP", "LEFT", "LEFT", "RIGHT", "DOWN", "LEFT", "UP", "DOWN"] }
   },
   {
     id: "interstate-ambulance",
@@ -242,9 +242,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Bravado Banshee",
     unlock: "Complete all combat challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "UP", "LEFT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "UP", "LEFT"] }
   },
   {
     id: "tuff-bmx",
@@ -2499,7 +2499,7 @@ function renderCheats() {
   });
 
   // Sort unlocked so top priority codes ($250k, Drunk, Repair, Parachute, Nitrous, Rhino Tank) lead row 1
-  const topPriority = ["cash-250-000", "drunk", "repair-vehicle", "parachute", "unlimited-nitrous", "haunters-rhino-tank", "max-health-armor", "lower-wanted-level", "super-jump", "fast-run", "swim-boost"];
+  const topPriority = ["cash-250-000", "drunk", "repair-vehicle", "parachute", "unlimited-nitrous", "haunters-rhino-tank", "explosive-shotgun", "bravado-banshee", "vehicle-force", "max-health-armor", "lower-wanted-level", "super-jump", "fast-run", "swim-boost"];
   unlocked.sort((a, b) => {
     const aIdx = topPriority.indexOf(a.id);
     const bIdx = topPriority.indexOf(b.id);
