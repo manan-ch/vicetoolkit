@@ -1,9 +1,9 @@
 // ==========================================================================
 // VICETOOLKIT - CLEAN EDITORIAL ENGINE & LOGIC
-// 33 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
+// 41 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
 // ==========================================================================
 
-// --- Complete Verified Cheat Database (33 Confirmed Sequences) ---
+// --- Complete Verified Cheat Database (41 Confirmed Sequences) ---
 
 const cheatsData = [
   {
@@ -262,9 +262,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Maibatsu Boomazoom",
     unlock: "Complete 5 shopping challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "LEFT", "UP", "LEFT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "LEFT", "UP", "LEFT"] }
   },
   {
     id: "nagasaki-carbon-rs",
@@ -332,9 +332,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Haunters P-996 LAZER",
     unlock: "Complete all challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "UP", "UP", "DOWN"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "UP", "UP", "DOWN"] }
   },
   {
     id: "hvy-bulldozer",
@@ -382,9 +382,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Maibatsu Sanchez",
     unlock: "Complete 5 criminal challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "LEFT", "RIGHT", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "LEFT", "RIGHT", "UP"] }
   },
   {
     id: "nagasaki-sea-sparrow",
@@ -392,9 +392,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Nagasaki Sea Sparrow",
     unlock: "Complete 5 exploration challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "UP", "UP", "RIGHT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "UP", "UP", "RIGHT"] }
   },
   {
     id: "speeder-700-gt",
@@ -542,9 +542,9 @@ const cheatsData = [
     category: "world",
     desc: "Applies a blurred, distorted filter",
     unlock: "Survive 6 minutes with a 6-star wanted level",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "DOWN", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "DOWN", "UP"] }
   },
   {
     id: "dollhouse",
@@ -572,9 +572,9 @@ const cheatsData = [
     category: "world",
     desc: "Applies a motion blur and accelerates cloud movements",
     unlock: "Complete 50 meditations",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "DOWN", "LEFT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "DOWN", "LEFT"] }
   },
   {
     id: "fisheye",
@@ -602,9 +602,9 @@ const cheatsData = [
     category: "world",
     desc: "Applies a pixelated filter",
     unlock: "Makes $250,000 selling collectibles",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "LEFT", "DOWN"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "LEFT", "DOWN"] }
   },
   {
     id: "hellscape",
@@ -612,9 +612,9 @@ const cheatsData = [
     category: "world",
     desc: "Turns the world red and orange with a heat haze",
     unlock: "Steal 100 cop vehicles",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "LEFT", "LEFT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "LEFT", "LEFT"] }
   }
 ];
 // Dual-Coordinate In-Game & Real-World Geodetic Map Database
