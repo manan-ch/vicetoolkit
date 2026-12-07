@@ -1,6 +1,6 @@
 // ==========================================================================
 // VICETOOLKIT - CLEAN EDITORIAL ENGINE & LOGIC
-// 41 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
+// 56 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
 // ==========================================================================
 
 // --- Complete Verified Cheat Database (41 Confirmed Sequences) ---
@@ -222,9 +222,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns an Interstate Ambulance",
     unlock: "Discover the Interstate Ambulance in the Progress menu",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "RIGHT", "RIGHT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "RIGHT", "RIGHT"] }
   },
   {
     id: "airboat-09",
@@ -252,9 +252,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Tuff BMX",
     unlock: "Complete 5 fitness challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "LEFT", "UP", "RIGHT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "LEFT", "UP", "RIGHT"] }
   },
   {
     id: "maibatsu-boomazoom",
@@ -272,9 +272,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Nagasaki Carbon RS",
     unlock: "Complete all exploration challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "LEFT", "UP", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "LEFT", "UP", "UP"] }
   },
   {
     id: "65-vapid-dominator",
@@ -282,9 +282,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a \u201965 Vapid Dominator",
     unlock: "Complete all fitness challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "LEFT", "RIGHT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "LEFT", "RIGHT"] }
   },
   {
     id: "progen-emerus",
@@ -292,9 +292,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Progen Emerus",
     unlock: "Complete all vehicle challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "UP", "RIGHT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "UP", "RIGHT"] }
   },
   {
     id: "inflatable-flamingo",
@@ -302,9 +302,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns an Inflatable Flamingo",
     unlock: "Destroy 50 cocaine flamingos",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "DOWN", "UP", "DOWN"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "DOWN", "UP", "DOWN"] }
   },
   {
     id: "mtl-pumper",
@@ -322,9 +322,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Vapid Stanier G2 Taxi",
     unlock: "Complete 5 sports challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "RIGHT", "LEFT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "RIGHT", "LEFT"] }
   },
   {
     id: "haunters-p-996-lazer",
@@ -352,9 +352,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Lapwing Mallard",
     unlock: "Complete 5 vehicle challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "UP", "UP", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "UP", "UP", "UP"] }
   },
   {
     id: "brimstone-golfer",
@@ -402,9 +402,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Speeder 700 GT",
     unlock: "Complete 5 combat challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "DOWN", "UP", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "DOWN", "UP", "UP"] }
   },
   {
     id: "truffade-thrax",
@@ -412,9 +412,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Truffade Thrax",
     unlock: "Complete all shopping challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "UP", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "UP", "UP"] }
   },
   {
     id: "western-zombie-bobber",
@@ -422,9 +422,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Western Zombie Bobber",
     unlock: "Complete all criminal challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "LEFT", "UP", "DOWN"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "LEFT", "UP", "DOWN"] }
   },
   {
     id: "move-time-forward",
@@ -432,9 +432,9 @@ const cheatsData = [
     category: "world",
     desc: "Moves the time of day forward",
     unlock: "Find 10 collectible watches",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "RIGHT", "UP", "DOWN", "RIGHT", "UP", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "RIGHT", "UP", "DOWN", "RIGHT", "UP", "UP"] }
   },
   {
     id: "pause-time-of-day",
@@ -442,9 +442,9 @@ const cheatsData = [
     category: "world",
     desc: "Pauses the current time of day",
     unlock: "Find 20 collectible watches",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "RIGHT", "UP", "DOWN", "RIGHT", "UP", "LEFT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "RIGHT", "UP", "DOWN", "RIGHT", "UP", "LEFT"] }
   },
   {
     id: "cycle-weather",
@@ -472,9 +472,9 @@ const cheatsData = [
     category: "world",
     desc: "Turns the world white with sparkling highlights",
     unlock: "Scan all space debris with WAINK",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "UP", "RIGHT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "UP", "RIGHT"] }
   },
   {
     id: "pinhole",
@@ -492,9 +492,9 @@ const cheatsData = [
     category: "world",
     desc: "Applies neon highlights to the world",
     unlock: "Discover all 16 Girlypop Vehicles",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "UP", "LEFT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "UP", "LEFT"] }
   },
   {
     id: "yesteryear",
@@ -2327,7 +2327,7 @@ function switchView(viewName, updateUrl = true) {
 
   // Preserve SSR <title> during initial load; only update title on interactive SPA view switches
   const sectionTitles = {
-    cheats: "GTA 6 Cheats & Safe Codes: 33 Working + 21 Vaults (PS5/Xbox)",
+    cheats: "GTA 6 Cheats & Safe Codes: 56 Working + 21 Vaults (PS5/Xbox)",
     map: "GTA 6 Interactive Map: All 2,532 Leonida Locations",
     vehicles: "GTA 6 Vehicles List: All 75 Cars, Speeds & Locations",
     weapons: "GTA 6 Weapons List: All 24 Guns, Stats & Spawns",
