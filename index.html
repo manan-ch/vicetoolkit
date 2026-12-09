@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2.8">
+  <link rel="stylesheet" href="style.css?v=2.9">
   <!-- Page-Specific Structured Data -->
   <script type="application/ld+json">
 {
@@ -200,12 +200,9 @@
           </p>
           <!-- Quick Jump Badges -->
           <div class="hero-jump-pills">
-            <a href="#cheatsCardsGrid" class="hero-pill-btn pill-highlight" onclick="const el = document.getElementById('appCheatSearch'); if (el) { el.scrollIntoView({ behavior: 'smooth' }); el.focus(); } return false;">🎮 61 Controller Cheats</a>
-            <a href="/map/" class="hero-pill-btn">🗺️ 2,532 Map Points</a>
-            <a href="/vehicles/" class="hero-pill-btn">🚗 75 Vehicles DB</a>
-            <a href="/weapons/" class="hero-pill-btn">🔫 24 Weapons</a>
-            <a href="/codes/" class="hero-pill-btn">🔐 21 Safe &amp; Door Codes</a>
-            <a href="/heists/" class="hero-pill-btn">🧮 Heist Calculator</a>
+            <a href="#cheatsCardsGrid" class="hero-pill-btn pill-highlight" onclick="const el = document.getElementById('appCheatSearch'); if (el) { el.scrollIntoView({ behavior: 'smooth' }); el.focus(); } return false;">Browse All 61 Cheats &darr;</a>
+            <a href="/codes/" class="hero-pill-btn">21 Safe &amp; Door Codes &rarr;</a>
+            <span style="font-size:0.78rem; color:#94a3b8; font-weight:600; padding-left:4px;">&bull; 61/61 Complete &bull; 2,532 Map Pins &bull; Session Saves Off</span>
           </div>
         </div>
 
@@ -226,42 +223,22 @@
       
 
 
-            <!-- Editorial Byline & 4-Tile Verification Scoreboard (Above-the-Fold Trust) -->
+            <!-- Compact Editorial Byline & Verification Strip -->
       <div class="eeat-byline-bar">
         <div class="eeat-byline-left">
           <span>By <a href="/about/" class="eeat-byline-author">ViceToolkit Verification Desk</a></span>
           <span>&bull;</span>
-          <span>Published Nov 22, 2026 &bull; Updated <time datetime="2026-12-09">Dec 9, 2026</time></span>
+          <span>Updated <time datetime="2026-12-09">Dec 9, 2026</time> (<a href="/updates/" style="color:inherit; text-decoration:underline;">Patch v01.003.001</a>)</span>
+          <span>&bull;</span>
+          <span><strong>61/61 Verified</strong> (PS5 &amp; Xbox)</span>
         </div>
         <div class="eeat-byline-links">
           <a href="/editorial-policy/">How We Verify</a>
-          <a href="/updates/">Patch v01.003.001 Notes</a>
+          <a href="/codes/">21 Safe Codes</a>
           <a href="/contact/">Report a Code</a>
         </div>
       </div>
 
-      <div class="eeat-scoreboard-grid">
-        <div class="eeat-score-tile">
-          <span class="eeat-score-label">Verified Cheats</span>
-          <span class="eeat-score-value">61 / 61 Working</span>
-          <span class="eeat-score-sub">100% PS5 &amp; Xbox Complete</span>
-        </div>
-        <a href="/codes/" class="eeat-score-tile">
-          <span class="eeat-score-label">Safe &amp; Door Combos</span>
-          <span class="eeat-score-value">21 Fixed Codes</span>
-          <span class="eeat-score-sub">Instant 1-Click Copy &rarr;</span>
-        </a>
-        <a href="/updates/" class="eeat-score-tile">
-          <span class="eeat-score-label">Live Console Build</span>
-          <span class="eeat-score-value">v01.003.001</span>
-          <span class="eeat-score-sub">Dec 8 Rockstar Patch &rarr;</span>
-        </a>
-        <div class="eeat-score-tile">
-          <span class="eeat-score-label">Save &amp; Trophy Rule</span>
-          <span class="eeat-score-value">Session Disabled</span>
-          <span class="eeat-score-sub">Reload clean save after use</span>
-        </div>
-      </div>
 
       <!-- Clean Unified Cheats Search & Filter Console -->
       <div class="cheats-control-strip">
@@ -277,6 +254,12 @@
           <div class="controller-toggle-group">
             <button class="controller-btn active" data-platform="ps5">PlayStation 5</button>
             <button class="controller-btn" data-platform="xbox">Xbox Series X|S</button>
+          </div>
+
+          <!-- View Mode Switcher (Cards vs Table - Zero Duplication) -->
+          <div class="cheats-view-mode-toggle" role="group" aria-label="View mode switcher">
+            <button type="button" class="view-mode-btn active" data-mode="cards" onclick="setCheatsViewMode('cards')">Cards</button>
+            <button type="button" class="view-mode-btn" data-mode="table" onclick="setCheatsViewMode('table')">Table</button>
           </div>
         </div>
 
@@ -1541,456 +1524,24 @@
         </div>
       </div>
 
-      <!-- Quick-Reference Verified Cheat Codes Table (Featured Snippet Matrix) -->
-      <div class="guide-section-block" id="cheatsMasterTableSection" style="margin-top: 32px;">
-        <div class="guide-section-header">
-          <span class="guide-section-kicker">VERIFIED v01.003.001 (DEC 8) &bull; ALL 61 / 61 COMPLETE</span>
-          <h2 class="guide-section-title">All 61 Working GTA 6 Cheat Codes Quick-Reference Table (PS5 &amp; Xbox)</h2>
-          <p class="guide-section-desc">Hold <strong>L1 + R1</strong> (PS5) or <strong>LB + RB</strong> (Xbox) while viewing your phone (D-Pad Up) and press any verified D-pad input below. Cross-checked against Rockstar Patch v01.003.001 testing &mdash; <a href="/editorial-policy/" style="color:var(--accent-primary); font-weight:700;">read our verification methodology</a>.</p>
-        </div>
-        <div class="intel-data-table-wrap">
-          <table class="intel-data-table" id="cheatsMasterTable">
+            <!-- Dynamic Table Mode Container (Hidden by Default - Populated on View Switch with Zero HTML Duplication) -->
+      <div class="cheats-table-wrap hidden" id="cheatsTableWrap">
+        <div class="table-responsive-box">
+          <table class="editorial-cheats-table">
             <thead>
               <tr>
-                <th>Cheat Name</th>
+                <th>Cheat Code &amp; Trigger</th>
                 <th>Category</th>
                 <th>Effect</th>
-                <th>Unlock Milestone</th>
-                <th>PS5 &amp; Xbox D-Pad Input (Hold L1+R1 / LB+RB)</th>
+                <th>Unlock Requirement</th>
+                <th>D-Pad Sequence</th>
               </tr>
             </thead>
-            <tbody>
-              <tr>
-                <td class="table-cell-bold">$250,000 Liquid Currency</td>
-                <td>MONEY</td>
-                <td>Instantly gives you $250,000</td>
-                <td>Make $250,000 from fenced goods</td>
-                <td class="table-cell-mono">UP, RIGHT, DOWN, LEFT, UP, LEFT, DOWN, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Instant Intoxication (Drunk Mode)</td>
-                <td>PLAYER</td>
-                <td>Instantly makes you and your partner drunk</td>
-                <td>Spend $2,500 on alcohol</td>
-                <td class="table-cell-mono">UP, LEFT, RIGHT, UP, UP, LEFT, RIGHT, UP, LEFT, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Pinhole Camera</td>
-                <td>WORLD</td>
-                <td>Applies a pinhole camera filter</td>
-                <td>Clear 25 gang operations with your partner</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, UP, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Yesteryear Vintage</td>
-                <td>WORLD</td>
-                <td>Applies a black & white CRT TV filter</td>
-                <td>Discover the Ridgeway</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, RIGHT, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Brimstone Golf Caddy</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Brimstone Golfer</td>
-                <td>Complete all sports challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, UP, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Haunters H-AT Heavy Anti-Tank</td>
-                <td>COMBAT</td>
-                <td>Adds a Haunters H-AT to your loadout</td>
-                <td>Blow up 100 vehicles</td>
-                <td class="table-cell-mono">RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Volatile Exploding Bottles</td>
-                <td>COMBAT</td>
-                <td>All bottles explode when damaged</td>
-                <td>Throw 100 molotovs</td>
-                <td class="table-cell-mono">DOWN, UP, LEFT, LEFT, RIGHT, DOWN, DOWN, UP, LEFT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Progen Emerus Hypercar</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Progen Emerus</td>
-                <td>Complete all vehicle challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, UP, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Truffade Thrax Exotic Supercar</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Truffade Thrax</td>
-                <td>Complete all shopping challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, UP, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Haunters P-996 LAZER Jet</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Haunters P-996 LAZER</td>
-                <td>Complete all challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, UP, UP, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Haunters Rhino Armored Tank</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Haunters Rhino Tank</td>
-                <td>Complete all survival challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, LEFT, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Instant Vehicle Repair & Restore</td>
-                <td>PLAYER</td>
-                <td>Fully repairs your current vehicle</td>
-                <td>Get 1st place in 10 races at Gellhorn Raceway, Thrillbilly Mud Club, and Boone Speedway</td>
-                <td class="table-cell-mono">RIGHT, DOWN, DOWN, RIGHT, DOWN, RIGHT, RIGHT, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Emergency Tactical Parachute</td>
-                <td>PLAYER</td>
-                <td>Adds a parachute to your loadout</td>
-                <td>Complete 50 skydives or base jumps from 300 feet or higher</td>
-                <td class="table-cell-mono">RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Unlimited Nitrous Boost</td>
-                <td>PLAYER</td>
-                <td>Nitrous and fuel never runs out on vehicles</td>
-                <td>Complete 50 stunt jumps</td>
-                <td class="table-cell-mono">RIGHT, DOWN, DOWN, RIGHT, DOWN, RIGHT, RIGHT, LEFT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Nagasaki Sea Sparrow Chopper</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Nagasaki Sea Sparrow</td>
-                <td>Complete 5 exploration challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, UP, UP, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Nagasaki Carbon RS Superbike</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Nagasaki Carbon RS</td>
-                <td>Complete all exploration challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, LEFT, UP, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Heavy Explosive Shotgun Shells</td>
-                <td>COMBAT</td>
-                <td>Adds a Mason & Keen Shortstraw to your loadout that fires explosive shells</td>
-                <td>Hit 100 enemies with explosive damage</td>
-                <td class="table-cell-mono">DOWN, UP, RIGHT, DOWN, LEFT, DOWN, UP, RIGHT, DOWN, LEFT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Bravado Banshee Classic</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Bravado Banshee</td>
-                <td>Complete all combat challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, UP, LEFT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Heavy Vehicle Ramming Force</td>
-                <td>COMBAT</td>
-                <td>Vehicle collisions launch targets</td>
-                <td>Kill 25 enemies with a vehicle</td>
-                <td class="table-cell-mono">DOWN, UP, LEFT, LEFT, RIGHT, DOWN, LEFT, UP, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Escalate Wanted Heat Level</td>
-                <td>WANTED</td>
-                <td>Raises your level of heat across the map</td>
-                <td>Complete the Main Story (91 Missions)</td>
-                <td class="table-cell-mono">LEFT, DOWN, RIGHT, DOWN, UP, DOWN, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Raise Wanted Search Level</td>
-                <td>WANTED</td>
-                <td>Raises your wanted level</td>
-                <td>Lose a 3-star wanted level 50 times</td>
-                <td class="table-cell-mono">LEFT, DOWN, RIGHT, DOWN, UP, RIGHT, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Unlimited Operational Focus</td>
-                <td>PLAYER</td>
-                <td>Focus never runs out</td>
-                <td>Complete the Main Story (91 Missions)</td>
-                <td class="table-cell-mono">DOWN, UP, UP, DOWN, UP, DOWN, UP, DOWN, UP, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Nullify Fall Impact (No Fall Damage)</td>
-                <td>PLAYER</td>
-                <td>You are immune to fall damage</td>
-                <td>Survive a freefall from 40 feet 20 times</td>
-                <td class="table-cell-mono">LEFT, LEFT, RIGHT, RIGHT, UP, DOWN, UP, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Tactical Body Armor</td>
-                <td>PLAYER</td>
-                <td>Adds body armor to your loadout</td>
-                <td>Complete 100 workouts</td>
-                <td class="table-cell-mono">DOWN, UP, LEFT, UP, UP, UP, UP, UP, DOWN, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Replenish All Munitions (Max Ammo)</td>
-                <td>COMBAT</td>
-                <td>Fills all ammo to maximum</td>
-                <td>Win 25 bronze medals or higher at shooting ranges</td>
-                <td class="table-cell-mono">DOWN, UP, RIGHT, DOWN, LEFT, LEFT, UP, UP, DOWN, LEFT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Infinite Ammunition Reserve</td>
-                <td>COMBAT</td>
-                <td>Ammo never runs out</td>
-                <td>Win 25 silver medals or higher at shooting ranges</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, UP, LEFT, RIGHT, LEFT, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Bottomless Clip (No Reload)</td>
-                <td>COMBAT</td>
-                <td>Ammo never runs out with no need to reload</td>
-                <td>Win 25 gold medals at shooting ranges</td>
-                <td class="table-cell-mono">LEFT, RIGHT, LEFT, UP, DOWN, RIGHT, UP, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Arm All Explosive Weapons</td>
-                <td>COMBAT</td>
-                <td>Adds all explosive weapons to your loadout with full ammo</td>
-                <td>Throw 100 grenades</td>
-                <td class="table-cell-mono">RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, LEFT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Incendiary / High-Explosive Rounds</td>
-                <td>COMBAT</td>
-                <td>All ammo is incendiary</td>
-                <td>Burn 100 enemies with fire damage</td>
-                <td class="table-cell-mono">DOWN, LEFT, UP, RIGHT, DOWN, LEFT, UP, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Superhuman Attack Force (Super Punch)</td>
-                <td>COMBAT</td>
-                <td>Bullets and melee attacks launch targets on impact</td>
-                <td>Complete the Main Story (91 Missions)</td>
-                <td class="table-cell-mono">DOWN, UP, LEFT, LEFT, RIGHT, DOWN, DOWN, UP, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Kinetic Exploding Throwables</td>
-                <td>COMBAT</td>
-                <td>Sports balls explode on impact</td>
-                <td>Complete the Main Story (91 Missions)</td>
-                <td class="table-cell-mono">DOWN, UP, LEFT, LEFT, RIGHT, DOWN, DOWN, UP, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Interstate Ambulance</td>
-                <td>VEHICLES</td>
-                <td>Spawns an Interstate Ambulance</td>
-                <td>Discover the Interstate Ambulance in the Progress menu</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, RIGHT, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Airboat 09 (Grassrivers Swamp)</td>
-                <td>VEHICLES</td>
-                <td>Spawns an Airboat 09</td>
-                <td>Complete 5 survival challenges</td>
-                <td class="table-cell-mono">UP, UP, RIGHT, DOWN, LEFT, LEFT, UP, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Tuff BMX Stunt Bicycle</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Tuff BMX</td>
-                <td>Complete 5 fitness challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, LEFT, UP, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Maibatsu Boomazoom Scooter</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Maibatsu Boomazoom</td>
-                <td>Complete 5 shopping challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, LEFT, UP, LEFT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn '65 Vapid Dominator Classic</td>
-                <td>VEHICLES</td>
-                <td>Spawns a ’65 Vapid Dominator</td>
-                <td>Complete all fitness challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, LEFT, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Inflatable Novelty Flamingo</td>
-                <td>VEHICLES</td>
-                <td>Spawns an Inflatable Flamingo</td>
-                <td>Destroy 50 cocaine flamingos</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, DOWN, UP, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn MTL Fire Pumper Truck</td>
-                <td>VEHICLES</td>
-                <td>Spawns an MTL Pumper</td>
-                <td>Discover the MTL Pumper in the Progress menu</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, RIGHT, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Vapid Stanier G2 Taxi Cab</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Vapid Stanier G2 Taxi</td>
-                <td>Complete 5 sports challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, RIGHT, LEFT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn HVY Industrial Bulldozer</td>
-                <td>VEHICLES</td>
-                <td>Spawns an HVY Bulldozer</td>
-                <td>Discover the HVY Bulldozer in the Progress menu</td>
-                <td class="table-cell-mono">RIGHT, DOWN, LEFT, UP, RIGHT, DOWN, LEFT, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Lapwing Mallard Stunt Plane</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Lapwing Mallard</td>
-                <td>Complete 5 vehicle challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, UP, UP, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Maibatsu Sanchez Dirt Bike</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Maibatsu Sanchez</td>
-                <td>Complete 5 criminal challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, LEFT, RIGHT, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Speeder 700 GT Offshore Boat</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Speeder 700 GT</td>
-                <td>Complete 5 combat challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, DOWN, UP, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Spawn Western Zombie Bobber Chopper</td>
-                <td>VEHICLES</td>
-                <td>Spawns a Western Zombie Bobber</td>
-                <td>Complete all criminal challenges</td>
-                <td class="table-cell-mono">LEFT, UP, RIGHT, DOWN, LEFT, LEFT, UP, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Fast-Forward World Time (+6 Hours)</td>
-                <td>WORLD</td>
-                <td>Moves the time of day forward</td>
-                <td>Find 10 collectible watches</td>
-                <td class="table-cell-mono">DOWN, RIGHT, UP, DOWN, RIGHT, UP, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Freeze Current Time of Day</td>
-                <td>WORLD</td>
-                <td>Pauses the current time of day</td>
-                <td>Find 20 collectible watches</td>
-                <td class="table-cell-mono">DOWN, RIGHT, UP, DOWN, RIGHT, UP, LEFT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Cycle Ambient Weather & Atmosphere</td>
-                <td>WORLD</td>
-                <td>Adjusts the weather conditions</td>
-                <td>Reveal the entire map</td>
-                <td class="table-cell-mono">UP, DOWN, LEFT, RIGHT, UP, DOWN, LEFT, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Golden Hour</td>
-                <td>WORLD</td>
-                <td>Applies a golden filter with a wide aspect ratio</td>
-                <td>Spend 4 hours holding hands</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, UP, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Powdered Sugar</td>
-                <td>WORLD</td>
-                <td>Turns the world white with sparkling highlights</td>
-                <td>Scan all space debris with WAINK</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, UP, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Neon Jungle</td>
-                <td>WORLD</td>
-                <td>Applies neon highlights to the world</td>
-                <td>Discover all 16 Girlypop Vehicles</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, UP, LEFT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Cataclysm Haze</td>
-                <td>WORLD</td>
-                <td>Fills the world with murky smoke</td>
-                <td>Discover Martha’s Vamos in the Progress menu</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, RIGHT, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: VHS Videotape Camcorder</td>
-                <td>WORLD</td>
-                <td>Applies a videotape-style filter</td>
-                <td>Complete 50 activities with your partner</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, RIGHT, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Dark Mirror Noir</td>
-                <td>WORLD</td>
-                <td>Flips the world upside down and turns it black</td>
-                <td>Make $500,000 selling vehicles</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, RIGHT, LEFT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Migraine Distortion</td>
-                <td>WORLD</td>
-                <td>Applies a blurred, distorted filter</td>
-                <td>Survive 6 minutes with a 6-star wanted level</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, DOWN, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Dollhouse Tilt-Shift</td>
-                <td>WORLD</td>
-                <td>Applies a vivid filter with a narrow aspect ratio</td>
-                <td>Spend 8 hours with your partner</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, DOWN, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Bubblegum Pastel Pop</td>
-                <td>WORLD</td>
-                <td>Turns the world purple and yellow with sparkling highlights</td>
-                <td>Find all 24 collectible cards for the Vice City Flamingos</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, DOWN, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Fast Forward Motion</td>
-                <td>WORLD</td>
-                <td>Applies a motion blur and accelerates cloud movements</td>
-                <td>Complete 50 meditations</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, DOWN, LEFT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Fisheye Wide Angle Lens</td>
-                <td>WORLD</td>
-                <td>Applies a fisheye filter</td>
-                <td>Catch 100 fish</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, LEFT, UP</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Faded Glory 1980s</td>
-                <td>WORLD</td>
-                <td>Applies a color CRT TV filter</td>
-                <td>Rob 50 stores with your partner</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, LEFT, RIGHT</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Retro 16-Bit Pixel Art</td>
-                <td>WORLD</td>
-                <td>Applies a pixelated filter</td>
-                <td>Makes $250,000 selling collectibles</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, LEFT, DOWN</td>
-              </tr>
-              <tr>
-                <td class="table-cell-bold">Atmospheric Filter: Hellscape Crimson Glow</td>
-                <td>WORLD</td>
-                <td>Turns the world red and orange with a heat haze</td>
-                <td>Steal 100 cop vehicles</td>
-                <td class="table-cell-mono">DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, LEFT, LEFT</td>
-              </tr>
-            </tbody>
+            <tbody id="cheatsTableBody"></tbody>
           </table>
         </div>
       </div>
+
 
 
 
@@ -2420,7 +1971,7 @@
       </div>
     </div>
   </footer>
-  <script src="app.js?v=2.5" defer></script>
+  <script src="app.js?v=2.6" defer></script>
   <script>
     document.addEventListener("DOMContentLoaded", function() {
       const heroSearch = document.getElementById("heroCheatSearch");

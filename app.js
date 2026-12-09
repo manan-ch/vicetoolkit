@@ -2357,13 +2357,20 @@ function switchView(viewName, updateUrl = true) {
   }
 }
 
-// --- CHEATS VIEW (HUD CARDS ENGINE) ---
+// --- CHEATS VIEW (HUD CARDS & TABLE TOGGLE ENGINE) ---
 function setCheatsViewMode(mode) {
-  cheatsViewMode = "cards";
+  cheatsViewMode = mode === "table" ? "table" : "cards";
   const cardsGrid = document.getElementById("cheatsCardsGrid");
-  if (cardsGrid) cardsGrid.classList.remove("hidden");
+  const tableWrap = document.getElementById("cheatsTableWrap");
+  if (cardsGrid) cardsGrid.classList.toggle("hidden", cheatsViewMode === "table");
+  if (tableWrap) tableWrap.classList.toggle("hidden", cheatsViewMode !== "table");
+  document.querySelectorAll(".view-mode-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.mode === cheatsViewMode);
+  });
   renderCheats();
+  playUiSound("click");
 }
+window.setCheatsViewMode = setCheatsViewMode;
 
 function filterByJump(category) {
   switchView("cheats");

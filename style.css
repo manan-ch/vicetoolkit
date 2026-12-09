@@ -7073,18 +7073,18 @@ input, select, textarea, button {
 /* The Framed Cinematic Stage */
 .cinematic-hero-card {
   position: relative;
-  border-radius: 20px;
+  border-radius: 18px;
   background: linear-gradient(135deg, #090d16 0%, #0f172a 50%, #181124 100%);
-  border: 1px solid rgba(244, 63, 94, 0.3);
-  box-shadow: 0 16px 40px -10px rgba(15, 23, 42, 0.18), 0 0 30px rgba(244, 63, 94, 0.1);
+  border: 1px solid rgba(244, 63, 94, 0.28);
+  box-shadow: 0 12px 32px -8px rgba(15, 23, 42, 0.16), 0 0 24px rgba(244, 63, 94, 0.08);
   overflow: hidden;
-  margin: 0.9rem 0 1.15rem 0;
-  padding: 1.75rem 2.25rem;
+  margin: 0.6rem 0 0.75rem 0;
+  padding: 1.3rem 1.85rem;
   color: #f8fafc;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 2rem;
+  gap: 1.75rem;
   min-height: 0;
   box-sizing: border-box;
 }
@@ -7201,11 +7201,11 @@ input, select, textarea, button {
 
 /* Hero Main Title */
 .hero-main-heading {
-  font-size: 2.35rem;
+  font-size: 2.05rem;
   font-weight: 900;
-  line-height: 1.12;
+  line-height: 1.1;
   letter-spacing: -0.03em;
-  margin: 0 0 0.65rem 0;
+  margin: 0 0 0.45rem 0;
   color: #ffffff;
 }
 
@@ -7329,12 +7329,12 @@ input, select, textarea, button {
 .hero-art-frame {
   position: relative;
   width: 100%;
-  max-width: 440px;
+  max-width: 340px;
   aspect-ratio: 16 / 10;
-  border-radius: 14px;
+  border-radius: 12px;
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5), 0 0 25px rgba(244, 63, 94, 0.15);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45), 0 0 20px rgba(244, 63, 94, 0.12);
   background: #000;
 }
 
@@ -7958,4 +7958,18 @@ a.eeat-score-tile:hover {
     max-height: 155px;
     overflow: hidden;
   }
+}
+
+/* Streamlined Control Strip Above-the-Fold Polish */
+.cheats-control-strip {
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.cheat-activation-flow {
+  padding: 9px 14px;
+}
+
+.eeat-byline-bar {
+  margin-bottom: 12px;
 }
