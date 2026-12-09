@@ -1,5 +1,5 @@
 # ViceToolkit (vicetoolkit.com)
-> Independent technical reference database, interactive GPS map, controller cheat repository, and patch tracker for Grand Theft Auto 6 (PS5 & Xbox Series X|S). Last Verified: December 7, 2026 (Title Update 930.087.001 / v01.003.000).
+> Independent technical reference database, interactive GPS map, controller cheat repository, and patch tracker for Grand Theft Auto 6 (PS5 & Xbox Series X|S). Last Verified: December 9, 2026 (Patch v01.003.001 / Xbox 1.0.3.1 / TU 930.087.001).
 
 ## Core Hubs
 - [GTA 6 Cheats & Safe Codes](https://vicetoolkit.com/): 56 verified working controller D-pad cheat inputs, all 61 unlock challenge criteria, activation instructions (D-Pad Up + Hold L1+R1 / LB+RB), and searchable matrix.
@@ -8,7 +8,7 @@
 - [75 Vehicles Database](https://vicetoolkit.com/vehicles/): Top speeds, archetypes, and spawn locations including Andrew Node's Truffade Thrax and VIN chop shop mechanics.
 - [24 Weapons Armory](https://vicetoolkit.com/weapons/): Ballistics stats, concealed carry vs vehicle trunk limits, and free field cache spawns.
 - [Heist Payout Calculator](https://vicetoolkit.com/heists/): Net take, crew cuts, and 10% fence fee planning tool.
-- [Live Patch Notes Tracker](https://vicetoolkit.com/updates/): Official Rockstar Title Update 930.087.001 (117 fixes) changelog and live Dec 2026 tracker.
+- [Live Patch Notes Tracker](https://vicetoolkit.com/updates/): Official Rockstar Dec 8 Patch v01.003.001 (1.0.3.1) & TU 930.087.001 (Nov 30, 117 fixes) changelogs and download sizes.
 - [Money & Economy Guide](https://vicetoolkit.com/money/): Active cash routes post-930.087.001 (Apollo Aggregates trunk-respawn glitch confirmed patched; Moses' Garage, Gruppe Sechs, BAWSAQ working).
 - [Mechanics & Technical FAQ](https://vicetoolkit.com/faq/): DualSense haptics, trunk stash, wanted AI, and session penalty documentation.
 
