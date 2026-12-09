@@ -1,9 +1,9 @@
 // ==========================================================================
 // VICETOOLKIT - CLEAN EDITORIAL ENGINE & LOGIC
-// 59 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
+// 61 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
 // ==========================================================================
 
-// --- Complete Verified Cheat Database (59 Confirmed Sequences) ---
+// --- Complete Verified Cheat Database (61 Confirmed Sequences) ---
 
 const cheatsData = [
   {
@@ -482,9 +482,9 @@ const cheatsData = [
     category: "world",
     desc: "Applies a pinhole camera filter",
     unlock: "Clear 25 gang operations with your partner",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "UP", "DOWN"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "UP", "DOWN"] }
   },
   {
     id: "neon-jungle",
@@ -502,9 +502,9 @@ const cheatsData = [
     category: "world",
     desc: "Applies a black & white CRT TV filter",
     unlock: "Discover the Ridgeway",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "RIGHT", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "DOWN", "UP", "RIGHT", "RIGHT", "UP", "LEFT", "LEFT", "RIGHT", "UP"] }
   },
   {
     id: "cataclysm",
@@ -2327,12 +2327,12 @@ function switchView(viewName, updateUrl = true) {
 
   // Preserve SSR <title> during initial load; only update title on interactive SPA view switches
   const sectionTitles = {
-    cheats: "GTA 6 Cheats & Safe Codes: 56 Working + 21 Vaults (PS5/Xbox)",
+    cheats: "GTA 6 Cheats & Safe Codes: All 61 Working + 21 Vaults (PS5/Xbox)",
     map: "GTA 6 Interactive Map: All 2,532 Leonida Locations",
     vehicles: "GTA 6 Vehicles List: All 75 Cars, Speeds & Locations",
     weapons: "GTA 6 Weapons List: All 24 Guns, Stats & Spawns",
     heists: "GTA 6 Heist Calculator: Net Payouts & Crew Cuts",
-    updates: "GTA 6 Patch Notes: TU 930.087.001 (v01.003.000) Tracker",
+    updates: "GTA 6 Patch Notes: Update v01.003.001 (Dec 8) & TU 930.087.001",
     money: "GTA 6 Money Guide: Fast Cash, Exploits & Real Estate",
     faq: "GTA 6 Mechanics & Tech Guide: DualSense, Trunk & Fuel"
   };
