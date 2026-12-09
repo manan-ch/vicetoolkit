@@ -1,9 +1,9 @@
 // ==========================================================================
 // VICETOOLKIT - CLEAN EDITORIAL ENGINE & LOGIC
-// 58 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
+// 59 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
 // ==========================================================================
 
-// --- Complete Verified Cheat Database (58 Confirmed Sequences) ---
+// --- Complete Verified Cheat Database (59 Confirmed Sequences) ---
 
 const cheatsData = [
   {
@@ -362,9 +362,9 @@ const cheatsData = [
     category: "vehicles",
     desc: "Spawns a Brimstone Golfer",
     unlock: "Complete all sports challenges",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "UP", "DOWN"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["LEFT", "UP", "RIGHT", "DOWN", "LEFT", "RIGHT", "UP", "DOWN"] }
   },
   {
     id: "haunters-rhino-tank",
@@ -2504,7 +2504,7 @@ function renderCheats() {
   });
 
   // Sort unlocked so top priority codes ($250k, Drunk, Repair, Parachute, Nitrous, Rhino Tank) lead row 1
-  const topPriority = ["cash-250-000", "drunk", "haunters-h-at", "exploding-bottles", "progen-emerus", "truffade-thrax", "haunters-p-996-lazer", "haunters-rhino-tank", "repair-vehicle", "parachute", "unlimited-nitrous", "nagasaki-sea-sparrow", "nagasaki-carbon-rs", "explosive-shotgun", "bravado-banshee", "vehicle-force", "max-health-armor", "lower-wanted-level", "super-jump", "fast-run"];
+  const topPriority = ["cash-250-000", "drunk", "brimstone-golfer", "haunters-h-at", "exploding-bottles", "progen-emerus", "truffade-thrax", "haunters-p-996-lazer", "haunters-rhino-tank", "repair-vehicle", "parachute", "unlimited-nitrous", "nagasaki-sea-sparrow", "nagasaki-carbon-rs", "explosive-shotgun", "bravado-banshee", "vehicle-force", "max-health-armor", "lower-wanted-level", "super-jump", "fast-run"];
   unlocked.sort((a, b) => {
     const aIdx = topPriority.indexOf(a.id);
     const bIdx = topPriority.indexOf(b.id);

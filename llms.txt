@@ -2,7 +2,7 @@
 > Independent technical reference database, interactive GPS map, controller cheat repository, and patch tracker for Grand Theft Auto 6 (PS5 & Xbox Series X|S). Last Verified: December 9, 2026 (Patch v01.003.001 / Xbox 1.0.3.1 / TU 930.087.001).
 
 ## Core Hubs
-- [GTA 6 Cheats & Safe Codes](https://vicetoolkit.com/): 58 verified working controller D-pad cheat inputs, all 61 unlock challenge criteria, activation instructions (D-Pad Up + Hold L1+R1 / LB+RB), and searchable matrix.
+- [GTA 6 Cheats & Safe Codes](https://vicetoolkit.com/): 59 verified working controller D-pad cheat inputs, all 61 unlock challenge criteria, activation instructions (D-Pad Up + Hold L1+R1 / LB+RB), and searchable matrix.
 - [21 Fixed Safe & Door Codes](https://vicetoolkit.com/codes/): Instant-copy codes for all 21 fixed safes and keypad weapon rooms (including La Cascara Motel 6969, Brooks Boatworks 6823, Pelican Valley Dock 0212).
 - [Interactive Leonida Map](https://vicetoolkit.com/map/): 2,532 categorized GPS coordinates and interactive checklist across Vice City, Port Gellhorn, Grassrivers, and Mount Kalaga.
 - [75 Vehicles Database](https://vicetoolkit.com/vehicles/): Top speeds, archetypes, and spawn locations including Andrew Node's Truffade Thrax and VIN chop shop mechanics.
