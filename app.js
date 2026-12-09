@@ -1,9 +1,9 @@
 // ==========================================================================
 // VICETOOLKIT - CLEAN EDITORIAL ENGINE & LOGIC
-// 56 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
+// 58 Confirmed Cheat Sequences, Authentic Vehicle Photos, & Leaflet GIS Map
 // ==========================================================================
 
-// --- Complete Verified Cheat Database (41 Confirmed Sequences) ---
+// --- Complete Verified Cheat Database (58 Confirmed Sequences) ---
 
 const cheatsData = [
   {
@@ -162,9 +162,9 @@ const cheatsData = [
     category: "combat",
     desc: "All bottles explode when damaged",
     unlock: "Throw 100 molotovs",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["DOWN", "UP", "LEFT", "LEFT", "RIGHT", "DOWN", "DOWN", "UP", "LEFT"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["DOWN", "UP", "LEFT", "LEFT", "RIGHT", "DOWN", "DOWN", "UP", "LEFT"] }
   },
   {
     id: "explosive-shotgun",
@@ -182,9 +182,9 @@ const cheatsData = [
     category: "combat",
     desc: "Adds a Haunters H-AT to your loadout",
     unlock: "Blow up 100 vehicles",
-    isTbd: true,
-    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["TBD"] },
-    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["TBD"] }
+    isTbd: false,
+    ps5: { trigger: "Phone (Up) + Hold L1 + Press R1", seq: ["RIGHT", "UP", "LEFT", "UP", "RIGHT", "UP", "LEFT", "UP", "UP"] },
+    xbox: { trigger: "Phone (Up) + Hold LB + Press RB", seq: ["RIGHT", "UP", "LEFT", "UP", "RIGHT", "UP", "LEFT", "UP", "UP"] }
   },
   {
     id: "attack-force",
@@ -2504,7 +2504,7 @@ function renderCheats() {
   });
 
   // Sort unlocked so top priority codes ($250k, Drunk, Repair, Parachute, Nitrous, Rhino Tank) lead row 1
-  const topPriority = ["cash-250-000", "drunk", "repair-vehicle", "parachute", "unlimited-nitrous", "haunters-rhino-tank", "explosive-shotgun", "bravado-banshee", "vehicle-force", "max-health-armor", "lower-wanted-level", "super-jump", "fast-run", "swim-boost"];
+  const topPriority = ["cash-250-000", "drunk", "haunters-h-at", "exploding-bottles", "progen-emerus", "truffade-thrax", "haunters-p-996-lazer", "haunters-rhino-tank", "repair-vehicle", "parachute", "unlimited-nitrous", "nagasaki-sea-sparrow", "nagasaki-carbon-rs", "explosive-shotgun", "bravado-banshee", "vehicle-force", "max-health-armor", "lower-wanted-level", "super-jump", "fast-run"];
   unlocked.sort((a, b) => {
     const aIdx = topPriority.indexOf(a.id);
     const bIdx = topPriority.indexOf(b.id);
